@@ -1,0 +1,9 @@
+entry_id,date,account,counterparty,description,amount,document_id,approver
+GL-001,2026-01-05,Accounts Payable,North Star Office Supplies,Office consumables invoice,12800,INV-2026-001,Chen Li
+GL-002,2026-01-08,Accounts Payable,Horizon Consulting,Internal control consulting milestone,85000,CON-2026-004,Wang Yue
+GL-003,2026-01-10,Accounts Payable,Horizon Consulting,Duplicate milestone payment,85000,CON-2026-004B,Wang Yue
+GL-004,2026-01-13,Accounts Payable,Blue Harbor Logistics,Freight settlement,24000,BL-2026-018,
+GL-005,2026-01-15,Accounts Payable,Zenith Related Trading,Equipment spare parts,120000,PO-2026-031,Zhao Ming
+GL-006,2026-01-18,Accounts Payable,North Star Office Supplies,Supplemental office consumables,12800,INV-2026-002,Chen Li
+GL-007,2026-01-22,Other Receivables,Employee Advance Clearing,Travel advance clearing,-6000,EA-2026-009,Liu Nan
+GL-008,2026-01-25,Accounts Payable,Metro IT Services,Software subscription,36000,IT-2026-012,Sun Rui

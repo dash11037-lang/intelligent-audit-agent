@@ -1,0 +1,7 @@
+vendor,tax_id,bank_account,related_party,risk_level
+North Star Office Supplies,91310000A001,622200000001,N,medium
+Horizon Consulting,91310000A002,622200000002,N,high
+Blue Harbor Logistics,91310000A003,622200000003,N,low
+Zenith Related Trading,91310000A004,622200000004,Y,high
+Metro IT Services,91310000A005,622200000005,N,medium
+Employee Advance Clearing,EMPLOYEE_POOL,internal,N,low
